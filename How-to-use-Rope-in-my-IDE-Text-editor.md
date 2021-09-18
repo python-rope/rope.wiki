@@ -1,4 +1,6 @@
-Document all known first and third party projects that supports rope, how to use rope in those environments, and the state of their integrations. This should be linked in the README for visibility to users who stumbled into this project and wants to quickly know the best option they have to integrate rope to their development environment.
+This page documents all known first and third party projects that supports rope, links to documentation on how to use rope in that environments, what features are supported, and whether or not the project is still maintained. 
+
+Use this page to help decide the best option for you to integrate rope to your development environment.
 
 # Vim
 
@@ -13,39 +15,46 @@ Document all known first and third party projects that supports rope, how to use
 
 - [elpy](https://github.com/jorgenschaefer/elpy): ...
 
-- traad: ...
+- [traad](https://github.com/abingham/traad): ...
 
 # Language Server Protocol (LSP)
 
 - [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-langauge-server`. 
 
-- [python-language-server (pyls)](https://github.com/palantir/python-language-server): not recommend, use `python-lsp-server` instead.
+- [python-language-server (pyls)](https://github.com/palantir/python-language-server): not recommend, use or migrate to `python-lsp-server` instead.
 
 # VSCode:
 
+**TODO: help needed by regular users of this IDE/editor to expand on this section**
+
 - vscode-python:
 
-
 # Sublime text
+
+**TODO: help needed by regular users of this IDE/editor to expand on this section**
 
 - [PyRefactor](https://github.com/dnatag/PyRefactor)
 
 # Spyder
 
-**TODO**
+**TODO: help needed by regular users of this IDE/editor to expand on this section**
 
 # Eric
 
-**TODO**
-
-# ropeide
-
-Reference implementation standalone IDE. This project is no longer maintained and is not recommended for use.
+**TODO: help needed by regular users of this IDE/editor to expand on this section**
 
 # kakoune
 
+**TODO: help needed by regular users of this IDE/editor to expand on this section**
+
 - [kak-rope](https://pypi.org/project/kak-rope/)
 
-# cli
+# CLI/Shell
+
+**TODO: help needed by regular users of this IDE/editor to expand on this section**
 
 - [roper](https://pypi.org/project/roper/)
+
+# ropeide
+
+A standalone IDE specifically developed to showcase the use of Rope. This project is no longer maintained and is not recommended for use.
