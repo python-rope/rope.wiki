@@ -5,9 +5,9 @@ Use this page to help you decide the best option for you to integrate rope to yo
 ## Vim
 
 - [ropevim](https://github.com/python-rope/ropevim): reference implementation, currently the most feature complete rope plugin that can be used in vim.
-  - Set up guide: TODO
+  - [Set up guide](https://github.com/python-rope/ropevim#installation)
   - Usage guide: TODO
-  - Supported feature matrix: TODO
+  - [Supported features matrix](https://github.com/python-rope/ropevim#keybinding)
 
 - [python-mode](https://github.com/python-mode/python-mode): implements most of rope functionality. The UI is a bit more polished than ropevim and it already implements most of rope, but it's missing a few of the more advanced refactoring options. 
   - Set up guide: TODO
