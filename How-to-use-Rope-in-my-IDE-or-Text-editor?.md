@@ -36,7 +36,7 @@ Use this page to help you decide the best option for you to integrate rope to yo
 - [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Currently, `pylsp` only supports only renaming and code completion, if you want to use full rope capability you are still going to need to find native integrations.
   - Set up guide: TODO
   - Usage guide: TODO
-  - Supported features matrix: TODO
+  - Supported features matrix: Rename, Completion
 
 
 - [python-language-server (pyls)](https://github.com/palantir/python-language-server): Not recommended. You should switch to `python-lsp-server` if you're still using `pyls`.
