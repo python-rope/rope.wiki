@@ -1,13 +1,13 @@
 There are a number of Vim integrations for using Rope:
 
 
-| Features                     | python-mode | ropevim     | pylsp-rope |
+| Features                     | ropevim     | python-mode | pylsp-rope |
 | ---------------------------- | ----------- | ----------- | ----------- |
-| Renaming                     | ✔️           | ...         | ...        |
-| Extract method               | ✔️           | ...         | ✔️          |
-| Extract variable             | ✔️           | ...         | ✔️          |
-| Move module/global/method    | ...          | ...         | ...         |
-| Inlining                     | ✔️           | ...         | ✔️         |
+| Renaming                     | ...         | ✔️          | ...        |
+| Extract method               | ...         | ✔️          | ✔️          |
+| Extract variable             | ...         | ✔️          | ✔️          |
+| Move module/global/method    | ...         | ...         | ...        |
+| Inlining                     | ...         | ✔️          | ✔️          |
 
 <!--
 | Restructure                  | ...         | ...         | ...         |
