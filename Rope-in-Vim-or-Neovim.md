@@ -18,14 +18,66 @@ Feature matrix (note: currently incomplete!):
 | Encapsulate Field            | ...         | ...         | ❌         |
 | Method to method object      | ...         | ...         | ❌         |
 
+# LSP Setup
 
-
-vim-lsp:
+## vim-lsp
 
 ``` vim
+" To enable pylsp-rope logging:
+"     \ 'cmd': {server_info->['pylsp', '-v', '--log-file', '/tmp/vim-lsp-log.txt']},
 autocmd User lsp_setup call lsp#register_server({
     \ 'name': 'pylsp',
     \ 'cmd': {server_info->['pylsp']},
     \ 'whitelist': ['python'],
     \ })
+
+
+" ... TODO: recommended key binds ...
+```
+
+## ALE
+
+``` vim
+" ALE LSP
+let g:ale_linters = {
+\   'python': ['pylsp'],
+\}
+
+" To enable pylsp-rope logging:
+" let g:ale_python_pylsp_options = '-v --log-file /tmp/ale-pylsp.log'
+```
+
+## Neovim Native LSP
+
+Note: currently very buggy, not recommended for now
+
+``` lua
+lua << EOF
+local nvim_lsp = require('lspconfig')
+
+local on_attach = function(client, bufnr)
+  local function buf_set_keymap(...) vim.api.nvim_buf_set_keymap(bufnr, ...) end
+  local function buf_set_option(...) vim.api.nvim_buf_set_option(bufnr, ...) end
+
+  local opts = { noremap=true, silent=true }
+
+  buf_set_keymap('n', '<Leader>ca', '<cmd>lua vim.lsp.buf.code_action()<CR>', opts)
+  buf_set_keymap('v', '<Leader>ca', '<cmd>lua vim.lsp.buf.range_code_action()<CR>', opts)
+
+end
+
+require'lspconfig'.pylsp.setup{
+  -- To enable pylsp-rope logging
+  -- cmd = { "pylsp", "-v", "--log-file", "/tmp/nvimlsp.log" },
+  cmd = { "pylsp" },
+
+  on_attach = on_attach,
+}
+
+```
+
+## coc.nvim
+
+``` vim
+map <Leader>ca <Plug>(coc-codeaction-selected) 
 ```
