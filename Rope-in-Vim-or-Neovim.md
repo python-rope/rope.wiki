@@ -24,7 +24,7 @@ Feature matrix (note: currently incomplete!):
 
 ``` vim
 " To enable pylsp-rope logging:
-"     \ 'cmd': {server_info->['pylsp', '-v', '--log-file', '/tmp/vim-lsp-log.txt']},
+"     \ 'cmd': {server_info->['pylsp', '-v', '--log-file', '/tmp/vim-lsp-pylsp.log']},
 autocmd User lsp_setup call lsp#register_server({
     \ 'name': 'pylsp',
     \ 'cmd': {server_info->['pylsp']},
@@ -68,7 +68,7 @@ end
 
 require'lspconfig'.pylsp.setup{
   -- To enable pylsp-rope logging
-  -- cmd = { "pylsp", "-v", "--log-file", "/tmp/nvimlsp.log" },
+  -- cmd = { "pylsp", "-v", "--log-file", "/tmp/nvim-pylsp.log" },
   cmd = { "pylsp" },
 
   on_attach = on_attach,
@@ -77,6 +77,39 @@ require'lspconfig'.pylsp.setup{
 ```
 
 ## coc.nvim
+
+In `:CocConfig`:
+``` json
+{
+  "languageserver": {
+    "python": {
+      "command": "python3",
+      "args": [
+        "-mpylsp"
+        // To enable pylsp-rope logging
+        // ,"-vv", "--log-file", "/tmp/coc-lsp.log"
+      ],
+      "trace.server": "verbose",
+      "filetypes": [
+        "python"
+      ],
+      "settings": {
+        "pyls": {
+        "enable": true,
+        "trace": {
+          "server": "verbose"
+        },
+        "commandPath": "",
+        "configurationSources": [
+          "pycodestyle"
+        ],
+        "plugins": {
+        }
+      }
+    }
+  }
+}
+```
 
 ``` vim
 map <Leader>ca <Plug>(coc-codeaction-selected) 
