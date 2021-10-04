@@ -30,8 +30,15 @@ autocmd User lsp_setup call lsp#register_server({
     \ 'whitelist': ['python'],
     \ })
 
+function! s:on_lsp_buffer_enabled() abort
+    nmap <buffer> <Leader>ca <plug>(lsp-code-action)
+endfunction
 
-" ... TODO: recommended key binds ...
+augroup lsp_install
+    autocmd!
+    autocmd User lsp_buffer_enabled call s:on_lsp_buffer_enabled()
+augroup END
+
 ```
 
 ## ALE
