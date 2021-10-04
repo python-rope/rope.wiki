@@ -4,9 +4,9 @@ Feature matrix (note: currently incomplete!):
 
 | Features                     | ropevim     | python-mode | python-lsp-server (pylsp-rope) |
 | ---------------------------- | ----------- | ----------- | ------------------------------ |
-| Renaming                     | ✔️          | ✔️          | ❌        |
-| Extract method               | ✔️          | ✔️          | ✔️<sup>[1](#note-1)</sup> |
-| Extract variable             | ✔️          | ✔️          | ✔️<sup>[1](#note-1)</sup> |
+| Renaming                     | ✔️          | ✔️          | ✔️<sup>[1](#note-jedi)</sup>        |
+| Extract method               | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
+| Extract variable             | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
 | Move module/global/method    | ✔️          | [buggy][1]  | ❌        |
 | Inlining                     | ✔️          | ✔️          | ✔️        |
 | Use function                 | ✔️          | ✔️          | ❌        |
@@ -19,7 +19,11 @@ Feature matrix (note: currently incomplete!):
 
 Footnotes:
 
-<a name="note-1">1</a>. 
+<a name="note-jedi">1</a>. 
+    Currently, python-lsp-server defaults to using Jedi for Renaming; 
+    but you can enable Renaming using Rope.
+
+<a name="note-fname">2</a>. 
     extracted variable/methods can only be created using default name by 
     pylsp-rope, you can use the Rename refactoring afterwards to set the 
     function name
