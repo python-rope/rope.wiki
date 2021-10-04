@@ -2,9 +2,8 @@ There are a number of Vim integrations for using Rope:
 
 Feature matrix (note: currently incomplete!):
 
-| Features                     | ropevim     | python-mode | python-lsp-server |
-|                              |             |             | pylsp-rope        |
-| ---------------------------- | ----------- | ----------- | ----------------- |
+| Features                     | ropevim     | python-mode | python-lsp-server (pylsp-rope) |
+| ---------------------------- | ----------- | ----------- | ------------------------------ |
 | Renaming                     | ✔️          | ✔️          | ❌        |
 | Extract method               | ✔️          | ✔️          | ✔️        |
 | Extract variable             | ✔️          | ✔️          | ✔️        |
