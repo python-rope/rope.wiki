@@ -5,8 +5,8 @@ Feature matrix (note: currently incomplete!):
 | Features                     | ropevim     | python-mode | python-lsp-server (pylsp-rope) |
 | ---------------------------- | ----------- | ----------- | ------------------------------ |
 | Renaming                     | ✔️          | ✔️          | ❌        |
-| Extract method               | ✔️          | ✔️          | ✔️        |
-| Extract variable             | ✔️          | ✔️          | ✔️        |
+| Extract method               | ✔️          | ✔️          | ✔️<sup>[1](#note-1)</sup> |
+| Extract variable             | ✔️          | ✔️          | ✔️<sup>[1](#note-1)</sup> |
 | Move module/global/method    | ✔️          | [buggy][1]  | ❌        |
 | Inlining                     | ✔️          | ✔️          | ✔️        |
 | Use function                 | ✔️          | ✔️          | ❌        |
@@ -14,8 +14,17 @@ Feature matrix (note: currently incomplete!):
 | Introduce Factory            | ✔️          | ❌          | ❌        |
 | Change method signature      | ✔️          | ✔️          | ❌        |
 | Transform module to package  | ...         | ...         | ❌         |
-| Encapsulate Field            | ...         | ...         | ❌         |
+| Encapsulate field            | ...         | ...         | ❌         |
 | Method to method object      | ...         | ...         | ❌         |
+
+Footnotes:
+
+<a name="note-1">1</a>. 
+    extracted variable/methods can only be created using default name by 
+    pylsp-rope, you can use the Rename refactoring afterwards to set the 
+    function name
+
+
 
 [1]: https://github.com/python-mode/python-mode/pull/1141
 
