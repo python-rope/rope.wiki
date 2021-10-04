@@ -42,7 +42,7 @@ Use this page to help you decide the best option for you to integrate rope to yo
 - [python-language-server (pyls)](https://github.com/palantir/python-language-server): Not recommended. You should switch to `python-lsp-server` if you're still using `pyls`.
 
 
-## VSCode:
+## VSCode
 
 **TODO: help needed by regular users of this IDE/editor to expand on this section**
 
