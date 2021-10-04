@@ -7,7 +7,7 @@ Feature matrix (note: currently incomplete!):
 | Renaming                     | ✔️          | ✔️          | ❌        |
 | Extract method               | ✔️          | ✔️          | ✔️        |
 | Extract variable             | ✔️          | ✔️          | ✔️        |
-| Move module/global/method    | ✔️          | buggy       | ❌        |
+| Move module/global/method    | ✔️          | [buggy][1]  | ❌        |
 | Inlining                     | ✔️          | ✔️          | ✔️        |
 | Use function                 | ✔️          | ✔️          | ❌        |
 | Restructure                  | ✔️          | ❌          | ❌        |
@@ -16,6 +16,8 @@ Feature matrix (note: currently incomplete!):
 | Transform module to package  | ...         | ...         | ❌         |
 | Encapsulate Field            | ...         | ...         | ❌         |
 | Method to method object      | ...         | ...         | ❌         |
+
+[1]: https://github.com/python-mode/python-mode/pull/1141
 
 # LSP Setup
 
