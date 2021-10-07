@@ -46,7 +46,10 @@ autocmd User lsp_setup call lsp#register_server({
     \ })
 
 function! s:on_lsp_buffer_enabled() abort
+
     nmap <buffer> <Leader>ca <plug>(lsp-code-action)
+    vmap <buffer> <Leader>ca :LspCodeAction<CR>
+
 endfunction
 
 augroup lsp_install
