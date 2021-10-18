@@ -33,11 +33,12 @@ Use this page to help you decide the best option for you to integrate rope to yo
 
 ## Language Server Protocol (LSP)
 
-- [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Currently, `pylsp` only supports only renaming and code completion, if you want to use full rope capability you are still going to need to find native integrations.
+- [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Out of the box, `pylsp` supports renaming and code completion using Rope; but you can now also install [pylsp-rope](https://github.com/python-rope/pylsp-rope) which is a plugin for python-lsp-server to extend the built-in refactoring capabilities of Rope. pylsp-rope is in early development, it does not yet support all features of Rope and do expect some bugs. If you want to use full rope capability you are still going to need to find native integrations.
   - Set up guide: TODO
   - Usage guide: TODO
-  - Supported features matrix: Rename, Completion
-
+  - Supported features matrix: 
+    - Rename, Completion (out of the box)
+    - Extract method, Extract variable, Inline, Use function, Method to Method object (with pylsp-rope)
 
 - [python-language-server (pyls)](https://github.com/palantir/python-language-server): Not recommended. You should switch to `python-lsp-server` if you're still using `pyls`.
 
