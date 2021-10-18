@@ -9,13 +9,13 @@ Feature matrix (note: currently incomplete!):
 | Extract variable             | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
 | Move module/global/method    | ✔️          | [buggy][1]  | ❌        |
 | Inlining                     | ✔️          | ✔️          | ✔️        |
-| Use function                 | ✔️          | ✔️          | ❌        |
+| Use function                 | ✔️          | ✔️          | ✔️        |
 | Restructure                  | ✔️          | ❌          | ❌        |
 | Introduce Factory            | ✔️          | ❌          | ❌        |
 | Change method signature      | ✔️          | ✔️          | ❌        |
 | Transform module to package  | ...         | ...         | ❌         |
 | Encapsulate field            | ...         | ...         | ❌         |
-| Method to method object      | ...         | ...         | ❌         |
+| Method to method object      | ...         | ...         | ✔️         |
 
 Footnotes:
 
