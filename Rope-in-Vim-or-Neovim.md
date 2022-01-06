@@ -103,7 +103,7 @@ require'lspconfig'.pylsp.setup{
 ## coc.nvim
 
 In `:CocConfig`:
-``` json
+``` js
 {
   "languageserver": {
     "python": {
