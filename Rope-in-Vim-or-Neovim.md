@@ -12,7 +12,7 @@ Feature matrix (note: currently incomplete!):
 | Use function                 | ✔️          | ✔️          | ✔️        |
 | Restructure                  | ✔️          | ❌          | ❌        |
 | Introduce Factory            | ✔️          | ❌          | ❌        |
-| Introduce Factory            | ...          | ❌          | ✔️        |
+| Introduce Parameter          | ...         | ❌          | ✔️        |
 | Change method signature      | ✔️          | ✔️          | ❌        |
 | Transform module to package  | ...         | ...         | ❌         |
 | Encapsulate field            | ...         | ...         | ❌         |
