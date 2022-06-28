@@ -2,6 +2,17 @@ This page documents all known first and third party projects that supports rope,
 
 Use this page to help you decide the best option for you to integrate rope to your development environment.
 
+
+## Language Server Protocol (LSP)
+
+- [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Out of the box, `pylsp` supports basic renaming and code completion using Rope; but you can now also install [pylsp-rope](https://github.com/python-rope/pylsp-rope) which is a first-party plugin for python-lsp-server to extend the built-in refactoring capabilities of Rope in pylsp. pylsp-rope is in early development, it does not yet support all features of Rope and do expect some bugs. If you're new to Rope, we recommend Rope using pylsp-rope as a starting point before delving into native integrations.
+  - Set up guide: TODO
+  - Usage guide: TODO
+  - Supported features matrix: See https://github.com/python-rope/rope/wiki/Rope-in-Vim-or-Neovim
+
+- [python-language-server (pyls)](https://github.com/palantir/python-language-server): Not recommended. You should switch to `python-lsp-server` if you're still using `pyls`.
+
+
 ## Vim
 
 - [ropevim](https://github.com/python-rope/ropevim): reference implementation, currently the most feature complete rope plugin that can be used in vim.
@@ -32,16 +43,6 @@ Use this page to help you decide the best option for you to integrate rope to yo
   - Set up guide: TODO
   - Usage guide: TODO
   - Supported features matrix: TODO
-
-## Language Server Protocol (LSP)
-
-- [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Out of the box, `pylsp` supports basic renaming and code completion using Rope; but you can now also install [pylsp-rope](https://github.com/python-rope/pylsp-rope) which is a first-party plugin for python-lsp-server to extend the built-in refactoring capabilities of Rope in pylsp. pylsp-rope is in early development, it does not yet support all features of Rope and do expect some bugs. If you want to use full rope capability you are still going to need to find native integrations.
-  - Set up guide: TODO
-  - Usage guide: TODO
-  - Supported features matrix: See https://github.com/python-rope/rope/wiki/Rope-in-Vim-or-Neovim
-
-- [python-language-server (pyls)](https://github.com/palantir/python-language-server): Not recommended. You should switch to `python-lsp-server` if you're still using `pyls`.
-
 
 ## VSCode
 
