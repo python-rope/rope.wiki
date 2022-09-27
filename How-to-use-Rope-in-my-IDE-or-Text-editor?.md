@@ -5,6 +5,8 @@ Use this page to help you decide the best option for you to integrate rope to yo
 
 ## Language Server Protocol (LSP)
 
+LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope can be used with pylsp-rope with any text editors or IDE that supports LSP.
+
 - [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Out of the box, `pylsp` supports basic renaming and code completion using Rope; but you can now also install [pylsp-rope](https://github.com/python-rope/pylsp-rope) which is a first-party plugin for python-lsp-server to extend the built-in refactoring capabilities of Rope in pylsp. pylsp-rope is in early development, it does not yet support all features of Rope and do expect some bugs. If you're new to Rope, we recommend Rope using pylsp-rope as a starting point before delving into native integrations.
   - Set up guide: TODO
   - Usage guide: TODO
