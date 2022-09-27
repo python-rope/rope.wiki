@@ -79,6 +79,15 @@ Use this page to help you decide the best option for you to integrate rope to yo
   - Usage guide: TODO
   - Supported features matrix: TODO
 
+## Lapce
+
+**TODO: help needed by regular users of this IDE/editor to expand on this section**
+
+- [kak-rope](https://github.com/superlou/lapce-python)
+  - Set up guide: TODO
+  - Usage guide: TODO
+  - Supported features matrix: TODO
+
 ## CLI/Shell
 
 **TODO: help needed by regular users of this IDE/editor to expand on this section**
