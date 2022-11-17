@@ -34,7 +34,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 
 - Using LSP. 
   - via [eglot](https://github.com/joaotavora/eglot)
-    - [example docs](https://gist.github.com/doolio/8c1768ebf33c483e6d26e5205896217f): *this doesn't include configuration for pylsp-rope*
+    - [example config](https://gist.github.com/doolio/8c1768ebf33c483e6d26e5205896217f): *this doesn't include configuration for pylsp-rope*
   - via [lsp-mode](https://github.com/emacs-lsp/lsp-mode)
 
 - [ropemacs](https://github.com/python-rope/ropemacs): reference implementation, currently the most feature complete rope plugin that can be used in emacs.
