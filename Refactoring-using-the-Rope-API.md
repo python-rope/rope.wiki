@@ -1,4 +1,4 @@
-If your IDE/editor doesn't support the kind of refactoring you needed yet, you can try using the Rope API directly.
+If your IDE/editor doesn't support the kind of refactoring you needed yet, but Rope already support it, you can try using the Rope API directly by writing a refactoring script that uses Rope as a library.
 
 This is the template for what most refactoring scripts would look like:
 
