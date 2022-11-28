@@ -115,4 +115,4 @@ If your favorite IDE/text editor or integration is not listed in this page, feel
 
 # See also
 
-- [Refactoring using the internal Rope API](Refactoring-using-the-internal-Rope-API.md)
+- [Refactoring using the internal Rope API](Refactoring-using-the-internal-Rope-API)
