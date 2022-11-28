@@ -112,3 +112,7 @@ A standalone IDE specifically developed to showcase the use of Rope. This projec
 # How to help?
 
 If your favorite IDE/text editor or integration is not listed in this page, feel free to add them to this page. Also if you believe some information here is is missing or incorrect, you're welcome to edit this page. 
+
+# See also
+
+- [Refactoring using the internal Rope API](Refactoring-using-the-internal-Rope-API.md)
