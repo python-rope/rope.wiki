@@ -32,19 +32,20 @@ Another example for move refactoring:
 ```python
 #!/usr/bin/env python
 from rope.base import project
-from rope.refactor import rename
+from rope.refactor import move
 
-proj = project.Project("/path/to/roperoot")
+proj = project.Project(".")
 
 resource = proj.get_resource("rope/base/project.py")
 
-offset = resource.read().index("import rope.base.fscommands") + len("import rope.base.")
-# offset = --------------------------------------^
+offset = resource.read().index('class NoProject') + len('class ')
+# offset = ---------------------------^
 
-refactoring = rename.Rename(proj, resource, offset)
+refactoring = move.create_move(proj, resource, offset)
 
+dest = proj.get_resource("rope/base/__init__.py")
 changes = refactoring.get_changes(
-    new_name="newfscommands",
+    dest=dest,
 )
 
 print(changes.get_description())
