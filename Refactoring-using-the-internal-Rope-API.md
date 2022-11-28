@@ -4,7 +4,7 @@ This is the template for what most refactoring scripts would look like:
 
 Example for rename refactoring:
 
-```
+```python
 #!/usr/bin/env python
 from rope.base import project
 from rope.refactor import rename
@@ -29,7 +29,7 @@ if input("Apply the changes [yn]? ").lower() == "y":
 
 Another example for move refactoring:
 
-```
+```python
 #!/usr/bin/env python
 from rope.base import project
 from rope.refactor import rename
