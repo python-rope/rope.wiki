@@ -57,4 +57,4 @@ if input("Apply the changes [yn]? ").lower() == "y":
 
 For further documentation on how to use Rope as a library, refer to [Rope API documentation](https://rope.readthedocs.io/en/latest/library.html#using-rope-as-a-library).
 
-There's also some really good [tour of Rope's codebase](https://youtu.be/NvV5OrVk24c) by Austin Bingham (author of [Traad](https://github.com/abingham/traad/)).
+There's also some really good [tour of Rope's codebase](https://youtu.be/NvV5OrVk24c) by Austin Bingham (author of [Traad](https://github.com/abingham/traad/)). The first 10 minutes of the video talked about Rope in general, the rest are more specific to Traad.
