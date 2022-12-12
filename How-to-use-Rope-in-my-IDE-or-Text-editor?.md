@@ -12,7 +12,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
   - Usage guide: TODO
   - Supported features matrix: See https://github.com/python-rope/rope/wiki/Rope-in-Vim-or-Neovim
 
-- [python-language-server (pyls)](https://github.com/palantir/python-language-server): Not recommended. You should switch to `python-lsp-server` if you're still using `pyls`.
+- [python-language-server (pyls)](https://github.com/palantir/python-language-server): **Deprecated and not recommended**. You should switch to `python-lsp-server` if you're still using `pyls`.
 
 
 ## Vim
@@ -117,7 +117,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 
 ## ropeide
 
-A standalone IDE specifically developed to showcase the use of Rope. This project is no longer maintained and is not recommended for use.
+A standalone IDE originally developed to showcase the use of Rope. This project is no longer maintained and is not recommended for use.
 
 # How to help?
 
