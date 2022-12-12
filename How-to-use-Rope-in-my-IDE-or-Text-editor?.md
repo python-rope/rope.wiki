@@ -115,6 +115,18 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
   - Usage guide: TODO
   - Supported features matrix: TODO
 
+- [ropecli](https://github.com/aevri/ropecli)
+
+  - Set up guide: TODO
+  - Usage guide: TODO
+  - Supported features matrix: TODO
+
+- [asunder](https://github.com/lalmei/asunder)
+
+  - Set up guide: TODO
+  - Usage guide: TODO
+  - Supported features matrix: TODO
+
 ## ropeide
 
 A standalone IDE originally developed to showcase the use of Rope. This project is no longer maintained and is not recommended for use.
