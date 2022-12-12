@@ -7,7 +7,7 @@ Use this page to help you decide the best option for you to integrate rope to yo
 
 LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope can be used with pylsp-rope with any text editors or IDE that supports LSP.
 
-- [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Out of the box, `pylsp` supports basic renaming and code completion using Rope; but you can now also install [pylsp-rope](https://github.com/python-rope/pylsp-rope) which is a first-party plugin for python-lsp-server to extend the built-in refactoring capabilities of Rope in pylsp. pylsp-rope is in early development, it does not yet support all features of Rope and do expect some bugs. If you're new to Rope, we recommend Rope using pylsp-rope as a starting point before delving into native integrations.
+- [python-lsp-server (pylsp)](https://pypi.org/project/python-lsp-server/): a maintained, community fork of `python-language-server`. Out of the box, `pylsp` supports basic renaming and code completion using Rope; but you can also install [pylsp-rope](https://github.com/python-rope/pylsp-rope) which is a first-party plugin for python-lsp-server to extend the built-in refactoring capabilities of Rope in pylsp. pylsp-rope is in early development, it does not yet support all features of Rope and do expect some bugs. If you're new to Rope, we recommend Rope using pylsp-rope as a starting point before delving into native integrations.
   - Set up guide: TODO
   - Usage guide: TODO
   - Supported features matrix: See https://github.com/python-rope/rope/wiki/Rope-in-Vim-or-Neovim
@@ -20,7 +20,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 - Using LSP. See [Language Server Protocol section](#language-server-protocol-lsp).
   - [Setting up LSP for Vim/Neovim](https://github.com/python-rope/rope/wiki/Rope-in-Vim-or-Neovim)
 
-- [ropevim](https://github.com/python-rope/ropevim): reference implementation, currently the most feature complete rope plugin that can be used in vim.
+- [ropevim](https://github.com/python-rope/ropevim): reference implementation, currently the most feature complete rope plugin that can be used in vim. New users are recommended to use pylsp-rope with your preferred Vim LSP plugin.
   - [Set up guide](https://github.com/python-rope/ropevim#installation)
   - Usage guide: TODO
   - [Supported features matrix](https://github.com/python-rope/ropevim#keybinding)
@@ -34,7 +34,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 
 - Using LSP. 
   - via [eglot](https://github.com/joaotavora/eglot)
-    - [example config](https://gist.github.com/doolio/8c1768ebf33c483e6d26e5205896217f) ([discuss](https://github.com/joaotavora/eglot/discussions/1096)): *this doesn't include configuration for pylsp-rope*
+    - [example config for python-lsp-server](https://gist.github.com/doolio/8c1768ebf33c483e6d26e5205896217f) ([discuss](https://github.com/joaotavora/eglot/discussions/1096)): *this doesn't include any specific configuration for rope or pylsp-rope*
   - via [lsp-mode](https://github.com/emacs-lsp/lsp-mode)
 
 - [ropemacs](https://github.com/python-rope/ropemacs): reference implementation, currently the most feature complete rope plugin that can be used in emacs.
