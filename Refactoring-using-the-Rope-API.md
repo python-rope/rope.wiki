@@ -1,4 +1,4 @@
-If your IDE/editor doesn't support the kind of refactoring you needed yet, but Rope already support it, you can try using the Rope API directly by writing a refactoring script that uses Rope as a library.
+If the IDE/editor rope integration plugin doesn't support the kind of refactoring you needed yet, but you see from [the documentation](https://rope.readthedocs.io/en/latest/overview.html) that the Rope library actually already support what you wanted to do, you can try using the Rope API directly by writing a refactoring script that uses Rope as a library.
 
 This is the template for what most refactoring scripts would look like:
 
@@ -54,3 +54,5 @@ if input("Apply the changes [yn]? ").lower() == "y":
 ```
 
 For further documentation on how to use Rope as a library, refer to [Rope API documentation](https://rope.readthedocs.io/en/latest/library.html#using-rope-as-a-library).
+
+There's also some really good [tour of Rope's codebase](https://youtu.be/NvV5OrVk24c) by Austin Bingham (author of Traad).
