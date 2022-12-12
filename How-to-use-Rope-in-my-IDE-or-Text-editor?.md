@@ -17,7 +17,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 
 ## Vim
 
-- Using LSP. See [Language Server Protocol section](#language-server-protocol-lsp).
+- Using LSP. Also see [Language Server Protocol section](#language-server-protocol-lsp).
   - [Setting up LSP for Vim/Neovim](https://github.com/python-rope/rope/wiki/Rope-in-Vim-or-Neovim)
 
 - [ropevim](https://github.com/python-rope/ropevim): reference implementation, currently the most feature complete rope plugin that can be used in vim. New users are recommended to use [pylsp-rope](https://github.com/python-rope/rope/wiki/How-to-use-Rope-in-my-IDE-or-Text-editor%3F#language-server-protocol-lsp) with your preferred Emacs LSP plugin.
@@ -32,7 +32,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 
 ## Emacs
 
-- Using LSP. 
+- Using LSP. Also see [Language Server Protocol section](#language-server-protocol-lsp).
   - via [eglot](https://github.com/joaotavora/eglot)
     - [example config for python-lsp-server](https://gist.github.com/doolio/8c1768ebf33c483e6d26e5205896217f) ([discuss](https://github.com/joaotavora/eglot/discussions/1096)): *this doesn't include any specific configuration for rope or pylsp-rope*
   - via [lsp-mode](https://github.com/emacs-lsp/lsp-mode)
