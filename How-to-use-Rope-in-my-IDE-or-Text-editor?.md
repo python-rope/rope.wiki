@@ -20,7 +20,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 - Using LSP. See [Language Server Protocol section](#language-server-protocol-lsp).
   - [Setting up LSP for Vim/Neovim](https://github.com/python-rope/rope/wiki/Rope-in-Vim-or-Neovim)
 
-- [ropevim](https://github.com/python-rope/ropevim): reference implementation, currently the most feature complete rope plugin that can be used in vim. New users are recommended to use pylsp-rope with your preferred Vim LSP plugin.
+- [ropevim](https://github.com/python-rope/ropevim): reference implementation, currently the most feature complete rope plugin that can be used in vim. New users are recommended to use [pylsp-rope](https://github.com/python-rope/rope/wiki/How-to-use-Rope-in-my-IDE-or-Text-editor%3F#language-server-protocol-lsp) with your preferred Vim LSP plugin.
   - [Set up guide](https://github.com/python-rope/ropevim#installation)
   - Usage guide: TODO
   - [Supported features matrix](https://github.com/python-rope/ropevim#keybinding)
@@ -37,7 +37,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
     - [example config for python-lsp-server](https://gist.github.com/doolio/8c1768ebf33c483e6d26e5205896217f) ([discuss](https://github.com/joaotavora/eglot/discussions/1096)): *this doesn't include any specific configuration for rope or pylsp-rope*
   - via [lsp-mode](https://github.com/emacs-lsp/lsp-mode)
 
-- [ropemacs](https://github.com/python-rope/ropemacs): reference implementation, currently the most feature complete rope plugin that can be used in emacs.
+- [ropemacs](https://github.com/python-rope/ropemacs): reference implementation, currently the most feature complete rope plugin that can be used in emacs. New users are recommended to use [pylsp-rope](https://github.com/python-rope/rope/wiki/How-to-use-Rope-in-my-IDE-or-Text-editor%3F#language-server-protocol-lsp) with your preferred Vim LSP plugin.
   - Set up guide: TODO
   - Usage guide: TODO
   - Supported features matrix: TODO
