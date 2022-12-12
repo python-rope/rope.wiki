@@ -52,7 +52,7 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
   - Usage guide: TODO
   - Supported features matrix: TODO
 
-## VSCode
+## VSCode/VSCodium
 
 **TODO: help needed by regular users of this IDE/editor to expand on this section**
 
@@ -60,6 +60,8 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
   - Set up guide: TODO
   - Usage guide: TODO
   - Supported features matrix: TODO
+
+- If you're a VSCode user and you know how to set up python-lsp-server with Rope in VSCode/VSCodium, please help update this documentation
 
 ## Sublime text
 
