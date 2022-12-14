@@ -26,7 +26,7 @@ changes = refactoring.get_changes(
 
 print(changes.get_description())
 if input("Apply the changes [yn]? ").lower() == "y":
-    changes.do()
+    project.do(changes)
 ```
 
 Another example for move refactoring:
@@ -52,7 +52,7 @@ changes = refactoring.get_changes(
 
 print(changes.get_description())
 if input("Apply the changes [yn]? ").lower() == "y":
-    changes.do()
+    project.do(changes)
 ```
 
 For further documentation on how to use Rope as a library, refer to [Rope API documentation](https://rope.readthedocs.io/en/latest/library.html#using-rope-as-a-library).
