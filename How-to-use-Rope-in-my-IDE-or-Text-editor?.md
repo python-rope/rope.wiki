@@ -129,6 +129,12 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
   - Usage guide: TODO
   - Supported features matrix: TODO
 
+## Atom
+
+The Atom editor itself is already unmaintained and out of life, and the plug-in website is likely to break sometime soon as well. You probably shouldn't continue using this editor. 
+
+- [ide-python](https://atom.io/packages/ide-python): this wraps over the old Palantir's `pyls`, it may be possible to switch over the LSP server to `pylsp`, but it seems to have been last updated before `pylsp-rope`, so it's unknown if it exposes any pylsp CodeAction.
+
 ## ropeide
 
 A standalone IDE originally developed to showcase the use of Rope. This project is no longer maintained and is not recommended for use.
