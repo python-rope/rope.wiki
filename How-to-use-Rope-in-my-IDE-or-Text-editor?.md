@@ -67,6 +67,11 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 
 **TODO: help needed by regular users of this IDE/editor to expand on this section**
 
+- [LSP-pylsp](https://github.com/sublimelsp/LSP-pylsp)
+  - Set up guide: TODO
+  - Usage guide: TODO
+  - Supported features matrix: TODO
+
 - [PyRefactor](https://github.com/dnatag/PyRefactor)
   - Set up guide: TODO
   - Usage guide: TODO
