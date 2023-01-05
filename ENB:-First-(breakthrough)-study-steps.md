@@ -117,14 +117,14 @@ def setUp(self):
     self.project = testutils.sample_project()
 ```
 A call to `g.pdb()` anywhere in `setUp` falls into the debugger for *all* tests in the `ObjectInferTest` class. This code tests `sample_project()` only for the hello world test:
-
+```python
 def setUp(self):
     super().setUp()
     if self.id().endswith('test_simple_type_inferencing'):
         g.pdb()
     self.project = testutils.sample_project()
-
-But looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
+```
+Looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
 
 ### Summary
 
