@@ -107,8 +107,7 @@ self.to_textual = transform.PyObjectToTextual(project)
 self.to_pyobject = transform.TextualToPyObject(project)
 self.doi_to_pyobject # doi only
 ```
-
-### Startup and setUp
+#### Startup and setUp
 
 `ObjectInferTest.setUp` executes a simplified version of Rope's startup logic:
 ```python
