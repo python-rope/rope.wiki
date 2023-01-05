@@ -15,7 +15,7 @@ I now have the general answers to the first three questions!
 
 My long-standing plan was to use one or more unit tests as a test bed for study. But what test to use?
 
-The first candidate was `codeanalyzetest.py`. **Breakthrough**! A brief look at that test file showed that the classes in Rope's `codeanalyze` module aren't directly involved in making inferences!
+The first candidate was `codeanalyzetest.py`. Aha! A brief look at that test file showed that the classes in Rope's `codeanalyze` module aren't directly involved in making inferences!
 
 The second candidate was `objectinfertest.py`. The name `test_simple_type_inferencing` looked promising:
 
