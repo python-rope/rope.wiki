@@ -61,6 +61,55 @@ But this summary is getting ahead of myself. It's *so* easy to succumb to the **
 
 ### Communication
 
+Single-stepping through a simple unit test puts allowed me to ignore those parts not involved in the test. This focus allowed me to take notes on those classes that *are* involved in the tests! Here are my notes re the communication between classes.
+
+```
+# PyObject ivars:
+self.type
+
+# DefinedName ivars:
+self.pyobject
+
+# PyDefinedObject ivars:
+self.pycore = pycore
+self.ast_node
+self.scope
+self.parent
+self.structural_attributes = None
+self.concluded_attributes  # _ConcludedData
+self.attributes = self.get_module()._get_concluded_data()
+self.defineds = None
+
+# _Inferred ivars:
+self.get_inferred = get_inferred
+self.concluded # _ConcludedData
+
+# _ConcludedData
+self.data
+
+# PyCore ivars:
+self.project
+self.cache_observers
+self.module_cache
+self.extension_cache
+self.object_info # ObjectInfoManager(project)
+
+# Scope/GlobalScope ivars:
+self.pycore
+self.pyobject
+self.parent
+scope[name] # PyName
+self.names  # GlobalScope only
+
+# ObjectInfoManager ivars:
+self.project = project
+self.to_textual = transform.PyObjectToTextual(project)
+self.to_pyobject = transform.TextualToPyObject(project)
+self.doi_to_pyobject # doi only
+```
+
+### Startup and setUp
+
 
 
 ### Summary
@@ -76,3 +125,7 @@ This test:
 
 **Data**: Afaik, The `Scope` class contains all (most?) of the computed type inferences. If `scope` is a `Scope`, statements of the form `scope[name]`, where `name` (a string) is a member of the scope, are the door through which all inferences may be obtained.
 
+**New questions**: I am most interested now in the following:
+- What is a `PyObject`? It clearly has a central role in soi.
+- What is `_Inferred`'s role?
+- What do all the data in `PyDefinedObject` mean?
