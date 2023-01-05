@@ -134,7 +134,7 @@ This test:
 - makes a simple (easily understood!) inference.
 - executes much of Rope's startup and soi code.
 
-**Communication**: Rope's startup logic creates Project and PyCore objects. Most classes can access these objects directly (through their ivars) or indirectly (through the ivars of other classes directly accessible from their ivars).
+**Communication**: Rope's startup logic creates Project and PyCore objects. Most classes can access these objects directly (through their ivars) or indirectly (through the ivars of other classes).
 
 **Data**: Afaik, the `Scope` class contains all (most?) of the computed type inferences. If `scope` is a `Scope`, statements of the form `scope[name]`, where `name` (a string) is a member of the scope, provide access to all inferences!
 
