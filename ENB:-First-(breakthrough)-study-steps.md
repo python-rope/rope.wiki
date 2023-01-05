@@ -140,7 +140,7 @@ This test:
 
 **Data**: Afaik, the `Scope` class contains all (most?) of the computed type inferences. If `scope` is a `Scope`, statements of the form `scope[name]`, where `name` (a string) is a member of the scope, provide access to all inferences!
 
-**Type inference**: The question "How does Rope make inferences?" still remains. I'll soon start single-stepping through interesting ast visitors.
+**Type inference**: The question "How does Rope make inferences?" remains. I'll soon start single-stepping through interesting ast visitors.
 
 **New questions**:
 - What is a `PyObject`? It clearly has a central role in soi.
@@ -149,4 +149,4 @@ This test:
 
 **The curse of knowledge**: Experienced devs don't understand the confusion of newbies. It's imperative to document Ahas immediately, before they become "obvious". For example, in retrospect (only!), `scope[name]` is the way to access inferences about `name`. The unit tests scream this fact. But newbies are overwhelmed with the blah, blah of blah of a large code base. *Everything* must be learned and internalized.
 
-In short: a very good day at the office!
+In short: a good day at the office!
