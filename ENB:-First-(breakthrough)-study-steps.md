@@ -129,7 +129,7 @@ def setUp(self):
     self.project = testutils.sample_project()
 ```
 
-Looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
+Looking at the *results* of the call to `testutils.sample_project()` was good enough at first.
 
 ### Summary
 
