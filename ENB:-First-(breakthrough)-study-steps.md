@@ -1,6 +1,6 @@
-Yesterday I started my active study of Rope's code. The following remarks will serve as pre-writing for Rope's missing Theory of Operation.
+Yesterday I started my active study of Rope's code. The following remarks are pre-writing for Rope's missing Theory of Operation.
 
-These first hours of study produced several breakthroughs. I must record my thoughts *now* before the insights seem too obvious to mention!
+These first hours of study produced several Ahas. This ENB records my thoughts before the insights seem too obvious to mention!
 
 ### First questions
 
@@ -61,7 +61,7 @@ But this summary is getting ahead of myself. It's *so* easy to succumb to the **
 
 ### Communication
 
-Single-stepping through a simple unit test puts allowed me to ignore those parts not involved in the test. This focus allowed me to take notes on those classes that *are* involved in the tests! Here are my notes regarding the communication between classes.
+Single-stepping through this unit test allowed me to ignore many other parts of Rope. I took notes on most of the classed I encountered. Here are notes regarding how classes gain access to data in other classes.
 
 <details>
 
