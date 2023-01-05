@@ -1,4 +1,4 @@
-Yesterday I started my active study of Rope's code.
+Yesterday I started my active study of Rope's code. The following remarks will serve as pre-writing for Rope's missing Theory of Operation.
 
 These first hours of study produced several breakthroughs. I must record my thoughts *now* before the insights seem too obvious to mention!
 
@@ -6,7 +6,7 @@ These first hours of study produced several breakthroughs. I must record my thou
 
 - How can I study the code *actively*?
 - How do classes communicate?
-- What data embodies type inference?
+- What data embody type inference?
 - How does Rope make type inferences?
 
 I now have the general answers to the first three questions!
@@ -62,6 +62,8 @@ But this summary is getting ahead of myself. It's *so* easy to succumb to the **
 ### Communication
 
 Single-stepping through a simple unit test puts allowed me to ignore those parts not involved in the test. This focus allowed me to take notes on those classes that *are* involved in the tests! Here are my notes regarding the communication between classes.
+
+<details>
 
 ```python
 # PyObject ivars:
@@ -123,11 +125,12 @@ def setUp(self):
         g.pdb()
     self.project = testutils.sample_project()
 ```
+
+</details>
+
 Looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
 
 ### Summary
-
-In hindsight, I might have started single-stepping earlier. But that delay is of little importance now.
 
 **Active study**: `ObjectInferTest.test_simple_type_inferencing` is my "Hello World" unit test.
 This test:
@@ -147,4 +150,4 @@ This test:
 
 **The curse of knowledge**: Experienced devs don't understand the confusion of newbies. It's imperative to document Ahas immediately, before they become "obvious". For example, in retrospect (only!), `scope[name]` is the way to access inferences about `name`. The unit tests scream this fact. But newbies are overwhelmed with the blah, blah, blah of a large code base. *Everything* must be learned and internalized.
 
-In short: a good day at the office!
+In short: a good day at the office! My study of Rope has entered a new, higher energy, phase.
