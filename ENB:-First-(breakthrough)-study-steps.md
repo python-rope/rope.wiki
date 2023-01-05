@@ -116,14 +116,15 @@ def setUp(self):
     super().setUp()
     self.project = testutils.sample_project()
 ```
-A call to `g.pdb()` anywhere in `setUp` falls into the debugger for *all* tests in the `ObjectInferTest` class. For now this isn't a huge concern. If I want to single-step through `sample_project` I can:
-- insert the call to `g.pdb()`,
-- look around,
-- kill the console :-)
+A call to `g.pdb()` anywhere in `setUp` falls into the debugger for *all* tests in the `ObjectInferTest` class. This code tests `sample_project()` only for the hello world test:
 
-An alternative might guard the call to `g.pdb()` with a test on self.description.
+def setUp(self):
+    super().setUp()
+    if self.id().endswith('test_simple_type_inferencing'):
+        g.pdb()
+    self.project = testutils.sample_project()
 
-In any case, looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
+But looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
 
 ### Summary
 
