@@ -63,7 +63,7 @@ But this summary is getting ahead of myself. It's *so* easy to succumb to the **
 
 Single-stepping through a simple unit test puts allowed me to ignore those parts not involved in the test. This focus allowed me to take notes on those classes that *are* involved in the tests! Here are my notes regarding the communication between classes.
 
-```
+```python
 # PyObject ivars:
 self.type
 
