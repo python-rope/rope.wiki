@@ -140,7 +140,9 @@ This test:
 
 **Data**: Afaik, the `Scope` class contains all (most?) of the computed type inferences. If `scope` is a `Scope`, statements of the form `scope[name]`, where `name` (a string) is a member of the scope, provide access to all inferences!
 
-**New questions**: I am most interested now in the following:
+**Type inference** The question "How does Rope make inferences?" still remains. I'll soon start single-stepping through more code. I'll likely trace interesting ast visitors.
+
+For starters, I'd like the answers to these questions:
 - What is a `PyObject`? It clearly has a central role in soi.
 - What is `_Inferred`'s role?
 - What do all the data in `PyDefinedObject` mean?
