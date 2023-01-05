@@ -57,7 +57,7 @@ def test_simple_type_inferencing(self):
 
     self.assertEqual(sample_class, a_var.get_type())
 ```
-But this summary is getting ahead of myself. It's *so* easy to succumb to the [curse of knowledge](https://en.wikipedia.org/wiki/Curse_of_knowledge)! The next few sections will discuss my notes from this "debugging" session.
+But this summary is getting ahead of myself. It's *so* easy to succumb to the [curse of knowledge](https://en.wikipedia.org/wiki/Curse_of_knowledge)! The next few sections will discuss my notes from this debugging/learning session.
 
 ### Communication
 
