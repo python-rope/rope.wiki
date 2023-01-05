@@ -2,10 +2,10 @@ Yesterday I started my active study of Rope's code.
 
 These first hours of study produced several breakthroughs. I must record my thoughts *now* before the insights seem too obvious to mention!
 
-### The initial code questions
+### First questions
 
 - How can I study the code *actively*?
-- How and where is the communication between classes?
+- How do classes communicate?
 - What data embodies type inference?
 - How does Rope make type inferences?
 
