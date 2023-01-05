@@ -116,7 +116,7 @@ def setUp(self):
     super().setUp()
     self.project = testutils.sample_project()
 ```
-A call to `g.pdb()` anywhere in `setUp` falls into the debugger for *all* tests in the `ObjectInferTest` class. This code tests `sample_project()` only for the hello world test:
+A call to `g.pdb()` anywhere in `setUp` falls into the debugger for *all* tests in the `ObjectInferTest` class. This code falls into `pdb` only for the hello world test:
 ```python
 def setUp(self):
     super().setUp()
