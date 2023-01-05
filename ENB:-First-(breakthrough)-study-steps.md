@@ -119,7 +119,7 @@ def setUp(self):
 Alas, putting a call to `g.pdb()` after the call to `super().setUp()` falls into the debugger for *all* tests in the `ObjectInferTest` class. For now this isn't a huge concern.
 
 If I want to single-step through `testutils.sample_project` I can:
-- insert the call to `g.pdb()`
+- insert the call to `g.pdb()`,
 - look around,
 - kill the console :-)
 
