@@ -109,6 +109,9 @@ self.to_textual = transform.PyObjectToTextual(project)
 self.to_pyobject = transform.TextualToPyObject(project)
 self.doi_to_pyobject # doi only
 ```
+
+</details>
+
 #### Startup and setUp
 
 `ObjectInferTest.setUp` executes a simplified version of Rope's startup logic:
@@ -125,8 +128,6 @@ def setUp(self):
         g.pdb()
     self.project = testutils.sample_project()
 ```
-
-</details>
 
 Looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
 
