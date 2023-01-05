@@ -116,9 +116,16 @@ def setUp(self):
     super().setUp()
     self.project = testutils.sample_project()
 ```
-Alas, putting a call to `g.pdb()` after the call to `super().setUp()` falls into the debugger for *all* tests in the `ObjectInferTest` class. For now this isn't a huge concern. If I want to single-step through `testutils.sample_project` I can insert the call to `g.pdb()`, look around, and then kill the console. An alternative might guard the call to `g.pdb()` with a test on self.description.
+Alas, putting a call to `g.pdb()` after the call to `super().setUp()` falls into the debugger for *all* tests in the `ObjectInferTest` class. For now this isn't a huge concern.
 
-In any case, looking around at the *results* of the call to `testutils.sample_project()` is good enough for now.
+If I want to single-step through `testutils.sample_project` I can:
+- insert the call to `g.pdb()`
+- look around,
+- kill the console :-)
+
+An alternative might guard the call to `g.pdb()` with a test on self.description.
+
+In any case, looking around at the *results* of the call to `testutils.sample_project()` was good enough for my initial explorations.
 
 ### Summary
 
