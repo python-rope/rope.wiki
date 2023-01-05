@@ -138,7 +138,7 @@ This test:
 
 **Communication**: Rope's startup logic creates Project and PyCore objects. Most classes can access these objects directly (through their ivars) or indirectly (through the ivars of other classes directly accessible from their ivars).
 
-**Data**: Afaik, The `Scope` class contains all (most?) of the computed type inferences. If `scope` is a `Scope`, statements of the form `scope[name]`, where `name` (a string) is a member of the scope, provide access to all inferences!
+**Data**: Afaik, the `Scope` class contains all (most?) of the computed type inferences. If `scope` is a `Scope`, statements of the form `scope[name]`, where `name` (a string) is a member of the scope, provide access to all inferences!
 
 **New questions**: I am most interested now in the following:
 - What is a `PyObject`? It clearly has a central role in soi.
