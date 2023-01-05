@@ -147,6 +147,6 @@ This test:
 - What is `_Inferred`'s role?
 - What do all the data in `PyDefinedObject` mean?
 
-**The curse of knowledge**: It's impossible for experienced devs to understand the confusion of newbies. It's imperative to document Ahas immediately, before they become "obvious". For example, in retrospect (only!), `scope[name]` is the way to access inferences about name. The unit tests scream this fact. But newbies are overwhelmed with the blah, blah of blah of a large code base. *Everything* must be learned, and internalized.
+**The curse of knowledge**: Experienced devs don't understand the confusion of newbies. It's imperative to document Ahas immediately, before they become "obvious". For example, in retrospect (only!), `scope[name]` is the way to access inferences about `name`. The unit tests scream this fact. But newbies are overwhelmed with the blah, blah of blah of a large code base. *Everything* must be learned and internalized.
 
 In short: a very good day at the office!
