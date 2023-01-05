@@ -4,7 +4,7 @@ These first hours of study produced several breakthroughs. I must record my thou
 
 ### The initial code questions
 
-- How can I study the code *actively*.
+- How can I study the code *actively*?
 - How and where is the communication between classes?
 - What data embodies type inference?
 - How does Rope make type inferences?
