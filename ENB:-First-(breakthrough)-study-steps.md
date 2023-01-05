@@ -150,4 +150,4 @@ This test:
 
 **The curse of knowledge**: Experienced devs don't understand the confusion of newbies. It's imperative to document Ahas immediately, before they become "obvious". For example, in retrospect (only!), `scope[name]` is the way to access inferences about `name`. The unit tests scream this fact. But newbies are overwhelmed with the blah, blah, blah of a large code base. *Everything* must be learned and internalized.
 
-In short: a good day at the office! My study of Rope has entered a new, higher energy, phase.
+In short: My study of Rope has entered a high energy phase.
