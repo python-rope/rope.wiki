@@ -19,4 +19,4 @@ def setUp(self):
     super().setUp()
     self.project = testutils.sample_project()
 ```
-and sample_project just creates a `Project` instance. Rope's actual startup code is much more complex, but for now I think it's safe to ignore the details.
+sample_project just creates a `Project` instance. Rope's actual startup code is much more complex, but for now I think it's safe to ignore these details.
