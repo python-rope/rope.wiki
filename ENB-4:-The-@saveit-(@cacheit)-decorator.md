@@ -328,7 +328,7 @@ ropetest\objectinfertest.py
 
 This decorator is clever:
 - It avoids having to create helper (private) ivars explicitly.
-- It creates the data structures on demand, thereby (usually!) avoiding sometimes thorny issues of exactly when to create data during startup.
+- It creates the data structures on demand, avoiding thorny issues concerning when to create data during startup.
 - It approves upon Leo's "finish-create" startup pattern.
 
 This decorator can create factories, but Rope doesn't seem to use this decorator that way.
