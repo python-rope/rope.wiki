@@ -58,9 +58,7 @@ def inject(func):
                     print(f"{tag} ivar: {injected_name:>30} = {description}")
                 else:
                     print("")
-                    g.printObj(
-                        obj, tag=f"{tag} ivar: {injected_name} = {description}"
-                    )
+                    g.printObj(obj, tag=f"{tag} ivar: {injected_name} = {description}")
             setattr(self, ivar_name, obj)
 
         return getattr(self, ivar_name)
