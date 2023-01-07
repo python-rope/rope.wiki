@@ -1,6 +1,6 @@
 This long Engineering Notebook post examines the `@saveit` (aka `@cacheit`) decorator in great detail. I spent a full working day attempting to understand what this decorator does, who calls it (and why), and its strengths and (maybe) weaknesses. I'll present detailed traces obtained by instrumenting the decorator.
 
-**tl;dr:** This decorator is a clever way of lazily initializing data. The decorator likely plays a marginal role in type inferences. Its docstring deserves improving, and a new name might be advisable.
+**tl;dr:** This decorator is a clever way of lazily initializing data. The decorator likely plays a marginal role in type inference. Its docstring deserves improving, and a new name might be advisable.
 
 **The decorator**
 
@@ -316,4 +316,12 @@ ropetest\objectinfertest.py
 ```
 
 </details>
+
+**Lazy initialization**
+
+To do.
+
+**Summary**
+
+To do.
 
