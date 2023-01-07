@@ -336,3 +336,5 @@ This decorator is clever:
 This decorator can create factories, but Rope doesn't seem to use this decorator that way.
 
 A proper docstring (or two?) should allow me to ignore this decorator :-) I'll soon propose a PR that improves this decorator's docstring, but that PR will not delay my studies.
+
+What name best describes this decorator? Neither `saveit` nor `cacheit` seems right to me. `lazy_inject` seems better. Any suggestions?
