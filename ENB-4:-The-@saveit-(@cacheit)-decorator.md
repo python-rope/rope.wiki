@@ -324,11 +324,13 @@ ropetest\objectinfertest.py
 
 </details>
 
-**Lazy initialization**
-
-To do.
-
 **Summary**
 
-To do.
+This decorator is clever:
+- It avoids having to create helper (private) ivars explicitly.
+- It creates the data structures on demand, thereby (usually!) avoiding sometimes thorny issues of exactly when to create data during startup.
+  It appears to be an improvement over Leo's "finish-create" startup pattern.
 
+This decorator could be used to create factories, but Rope apparently doesn't use this decorator that way.
+
+A proper docstring (or two?) should allow me to ignore this decorator :-) I'll soon propose a PR that improves this decorator's docstring, but that PR will not delay further researches.
