@@ -1,6 +1,6 @@
 The [curse of knowledge](https://en.wikipedia.org/wiki/Curse_of_knowledge) is a cognitive bias that occurs when an individual assumes that other individuals have the background knowledge to understand their communication.
 
-Rope's documentation is confusing and largely missing. I lament Rope's non-existent (afaik) Theory of Operation.
+Rope's documentation is confusing and often missing. I lament Rope's non-existent (afaik) Theory of Operation.
 
 The curse of knowledge likely explains these defects. Rope's devs are knowledgeable and dedicated. I do not believe they intend to haze potential new devs, but Rope's documentation is frustrating. It's a good thing I can be very stubborn!
 
