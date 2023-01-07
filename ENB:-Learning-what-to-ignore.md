@@ -11,3 +11,13 @@ Previously I thought this decorator might be involved in saving/caching results 
 All classes should have proper docstrings, especially those classes with clashing names. The docstring should clearly describe the differences between the two classes. I'll say more about the costs of Rope's present documentation in another ENB.
 
 As a Leo-specific workaround, I'll disambiguate the class names in the (Leo) nodes that contain those classes.
+
+**Rope's startup code**
+
+`ObjectInferTest.setUp` is:
+```python
+def setUp(self):
+    super().setUp()
+    self.project = testutils.sample_project()
+```
+and sample_project just creates a `Project` instance. Rope's actual startup code is much more complex, but for now I think it's safe to ignore the details.
