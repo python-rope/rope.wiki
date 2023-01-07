@@ -6,10 +6,9 @@ Previously I thought this decorator might be involved in saving/caching results 
 
 **Clashing class names**
 
-`pyobjects.py` and `pyobjectsdef.py` contain classes with the same names. I would prefer that these classes have separate names, but I can easily live with the present naming scheme. When single-stepping through code, the debugger will, for example, report that an object is a `pyobjectsdef.PyClass`. In other words, the module name suffices to disambiguate the classes.
+`pyobjects.py` and `pyobjectsdef.py` contain classes with the same names, which was confusing. I can easily live with the present naming scheme because the debugger will report both the module and class names.
 
-All classes should have proper docstrings, especially those classes with clashing names. The docstring should clearly describe the differences between the two classes. I'll say more about the costs of Rope's present documentation in another ENB.
-
+Still, it would be best if docstrings clearly explain the differences between classes with the same name! I'll say more about the costs of Rope's present documentation in another ENB.
 As a Leo-specific workaround, I'll disambiguate the class names in the (Leo) nodes that contain those classes.
 
 **Rope's startup code**
