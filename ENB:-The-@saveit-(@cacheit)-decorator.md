@@ -90,6 +90,15 @@ ropetest\objectinfertest.py
 
 Some of the injected values are class (instances). Other values are ints, dicts, lists, etc. The traces don't distinguish between a class *instance* and class *name* (which could be used as a factory). However, I *think* all the injected values are instances, not factories.
 
+**Note**: The "injected" class (LHS) not be the same as the "injecting" (RHS) class, as in these entries:
+```console
+@inject ivar:                Project._pycore = _Project.pycore                = PyCore
+@inject ivar:               Project._history = _Project.history               = History
+@inject ivar:      CreateFolder.__operations = Change._operations             = _ResourceOperations
+@inject ivar:        GlobalScope._get_scopes = Scope.get_scopes               = list
+@inject ivar:    ClassScope._get_logical_end = Scope.get_logical_end          = int
+```
+
 Here is the verbose version of the traces:
 
 <details>
