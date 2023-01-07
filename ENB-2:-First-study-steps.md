@@ -112,7 +112,7 @@ self.doi_to_pyobject # doi only
 
 </details>
 
-#### Startup and setUp
+### Startup and setUp
 
 `ObjectInferTest.setUp` executes a simplified version of Rope's startup logic:
 ```python
