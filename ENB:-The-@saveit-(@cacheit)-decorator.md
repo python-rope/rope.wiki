@@ -90,9 +90,7 @@ ropetest\objectinfertest.py
 @inject ivar:  BuiltinObject._get_attributes = BuiltinClass.get_attributes    = dict
 ```
 
-Some of the injected values are class (instances). Other values are ints, dicts, lists, etc.
-
-The traces don't distinguish between a class *instance* and class *name* (which could be used a factory). However, I *think* all the injected values are instances, not factories.
+Some of the injected values are class (instances). Other values are ints, dicts, lists, etc. The traces don't distinguish between a class *instance* and class *name* (which could be used a factory). However, I *think* all the injected values are instances, not factories.
 
 Here are is the verbose version of the traces:
 
