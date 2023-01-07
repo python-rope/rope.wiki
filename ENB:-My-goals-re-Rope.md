@@ -5,7 +5,7 @@ My goals:
 
 Imo, these goals are worth any amount of work. I think I've already demonstrated my appetite for this project.
 
-Which reminds me of one of my favorite [Onion](https://www.theonion.com/) horoscope:
+Which reminds me of one of my favorite [Onion](https://www.theonion.com/) horoscopes:
 
 Gemini (May 21 to June 21)
 
