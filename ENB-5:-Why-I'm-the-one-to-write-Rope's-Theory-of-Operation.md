@@ -7,8 +7,6 @@ My superpowers:
 - I won't settle for hand-waving. I know what good documentation is (and isn't).
 - I enjoy editing. I have taken great care with these ENBs. I'll do the same with later drafts.
 
-BTW, I use the free version of [Grammarly](https://www.grammarly.com/) to check my writing. Improving Grammarly's score is a fun game.
-
-Grammarly is far from perfect:
+BTW, I use the free version of [Grammarly](https://www.grammarly.com/) to check my writing. Improving Grammarly's score is a fun game. Grammarly is far from perfect:
 - It is obsessed with commas.
 - A clean bill of health does not mean the larger scale blunders are impossible.
