@@ -8,6 +8,6 @@ My superpowers:
 - I enjoy editing. I have taken great care with these ENBs. I'll do the same with later drafts.
 - I know how to pace myself. I've been happily programming for 50+ years.
 
-BTW, I use the free version of [Grammarly](https://www.grammarly.com/) to check my writing. Improving Grammarly's score is a fun game. Grammarly is not perfect:
+I use the free version of [Grammarly](https://www.grammarly.com/) to check my writing. Improving Grammarly's score is a fun game. Grammarly is not perfect:
 - It is obsessed with commas.
 - Grammarly does not catch large-scale writing blunders.
