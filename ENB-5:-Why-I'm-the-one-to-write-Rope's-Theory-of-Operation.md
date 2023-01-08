@@ -6,7 +6,7 @@ My super powers:
   I am not likely to skip over explanatory steps.
 - I care about writing and documentation.
   My primary motivation is discovering how things work.
-- I am patient and persistent.
+- I am patient, persistent, and relentless.
   When an Aha happens, I'll write it up immediately,
   before the curse of knowledge makes the writing difficult.
 - I don't settle for hand-waving.
