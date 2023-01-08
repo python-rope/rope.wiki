@@ -2,7 +2,7 @@ This long Engineering Notebook post examines the `@saveit` (aka `@cacheit`) deco
 
 **tl;dr:** This decorator is a clever way of lazily initializing data. The decorator likely plays a marginal role in type inference. Its docstring deserves improving, and a new name might be advisable.
 
-This ENB is pre-writing for a better docstring for `@saveit`. The ENB illustrates the care needed to create Rope's Theory of Operation. In particular, documentation must be written before the curse of knowledge renders everything "obvious".
+This ENB is pre-writing for a better docstring for `@saveit`. The ENB illustrates I'm suited to create Rope's Theory of Operation. Documentation must be written before the curse of knowledge renders everything "obvious".
 
 ### The decorator
 
