@@ -343,7 +343,7 @@ def _wrapper(self, *args, **kwds):
 After much study it is now "clear" that this code does two things:
 
 - It implements the **singleton pattern**: the line `setattr(self, name, func(self, *args, **kwds))` is only ever executed once.
-- It injects a private **private helper ivar* into `self`. The name of this ivar is "_" + func.__name__, but see below.
+- It injects a **private helper ivar** into `self`. The name of this ivar is "_" + func.__name__, but see below.
 
 Notes:
 - *Only this decorator* is ever going to use the private ivar.
