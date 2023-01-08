@@ -4,5 +4,5 @@ My superpowers:
 - Understanding does not come quickly for me. I am not likely to skip over explanatory steps.
 - I care about writing and documentation. I want to share my knowledge with others.
 - I am patient and persistent. I'll write up Ahas *immediately*, before the curse of knowledge intervenes.
-- I won't settle for hand-waving. I know what a complete description (or proof) is (and isn't).
-- I have taken great care with these ENBs. I'll do the same with later drafts.
+- I won't settle for hand-waving. I know what good documentation is (and isn't).
+- I enjoy editing. I have taken great care with these ENBs. I'll do the same with later drafts.
