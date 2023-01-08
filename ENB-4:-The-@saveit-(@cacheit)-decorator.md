@@ -343,7 +343,7 @@ def _wrapper(self, *args, **kwds):
 After much study it is now "clear" that this code does two things:
 
 - It implements the **singleton pattern**: the line `setattr(self, name, func(self, *args, **kwds))` is only ever executed once.
-- It injects a **private helper ivar** into `self`. The name of this ivar is "_" + func.__name__, but see below.
+- It injects a **private helper ivar** into `self`. The name of this ivar is `"_" + func.__name__`, but see below.
 
 Notes:
 - *Only this decorator* is ever going to use the private ivar.
@@ -356,7 +356,7 @@ Notes:
 
 1. `f"_singleton_{func.__name__}.replace('__', '_')` would be a better name for the private helper ivar.
 2. `@singleton` seems like a better name than either `@saveit` or `@cacheit`.
-3. If Rope *does* use this decorator to create factories, then a *separate* decorator (called `@factory`) would be a good idea.
+3. If Rope *does* use this decorator to create factories, then a *separate* `@factory` decorator would be a good idea.
    - In that case, `f"_factory_{func.__name__}.replace('__', '_')` would be a good name for the private helper ivar.
    - More importantly, the docstring for `@factory` would be different from the docstring of `@singleton`!
 
