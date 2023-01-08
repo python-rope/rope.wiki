@@ -2,7 +2,7 @@ This long Engineering Notebook post examines the `@saveit` (aka `@cacheit`) deco
 
 **tl;dr:** This decorator is a clever way of lazily initializing data. The decorator likely plays a marginal role in type inference. Its docstring deserves improving, and a new name might be advisable.
 
-**The decorator**
+### The decorator
 
 Here is the existing decorator:
 ```python
@@ -24,7 +24,7 @@ Those with the curse of knowledge (including me, now) might ask, "What's the big
 
 This seemingly simple decorator has complex effects. Let's take a closer look.
 
-**Tracing the decorator**
+### Tracing the decorator
 
 Here is the decorator, renamed, with a new docstring, and instrumented with tracing code:
 
@@ -326,15 +326,49 @@ ropetest\objectinfertest.py
 
 </details>
 
-**Summary**
+### So, what does this decorator do?
+
+Heh. I omitted this section in the first draft due to the curse of (newly-acquired) knowledge!
+
+This is a clever, useful decorator. Let's look again at the wrapper, including its context
+
+```python
+name = "_" + func.__name__
+
+def _wrapper(self, *args, **kwds):
+    if not hasattr(self, name):
+        setattr(self, name, func(self, *args, **kwds))
+    return getattr(self, name)
+```
+After much study it is now "clear" that this code does two things:
+
+- It implements the **singleton pattern**: the line `setattr(self, name, func(self, *args, **kwds))` is only ever executed once.
+- It injects a private **private helper ivar* into `self`. The name of this ivar is "_" + func.__name__, but see below.
+
+Notes:
+- *Only this decorator* is ever going to use the private ivar.
+- This decorator could be called "lazy": the *wrapper* calls `func` (and injects the helper ivar)
+  only when first executed, *not* at import time.
+- `func` could return a (Callable) factory *function* (not a value).
+  In that case the decorator itself creates the infrastructure for a factory, not a singleton.
+
+Suggestions:
+
+1. `f"_singleton_{func.__name__}.replace('__', '_')` would be a better name for the private helper ivar.
+2. `@singleton` seems like a better name than either `@saveit` or `@cacheit`.
+3. If Rope *does* use this decorator to create factories, then a *separate* decorator (called `@factory`) would be a good idea.
+   - In that case, `f"_factory_{func.__name__}.replace('__', '_')` would be a good name for the private helper ivar.
+   - More importantly, the docstring for `@factory` would be different from the docstring of `@singleton`!
+
+### Summary
 
 This decorator is clever:
 - It avoids having to create helper (private) ivars explicitly.
 - It creates the data structures on demand, avoiding thorny issues concerning when to create data during startup.
 - It approves upon Leo's "finish-create" startup pattern.
 
-This decorator can create factories, but Rope doesn't seem to use this decorator that way.
+`@singleton` seems like a better name than either `saveit` or `cacheit`.
 
-A proper docstring (or two?) should allow me to ignore this decorator :-) I'll soon propose a PR that improves this decorator's docstring, but that PR will not delay my studies.
+A *separate* `@factory` decorator would be appropriate if `func` returns a factory instead of an unchanging value.
 
-What name best describes this decorator? Neither `saveit` nor `cacheit` seems right to me. `lazy_inject` seems better. Any suggestions?
+I can (mostly) ignore this decorator now. The decorator involves startup, not type inference.
