@@ -7,7 +7,7 @@ My super powers:
 - I care about writing and documentation.
   My primary motivation is discovering how things work.
 - I am patient and persistent.
-  When an Aha happens I'll write it up immediately,
-  before the curse of knowledge make the writing difficult.
+  When an Aha happens, I'll write it up immediately,
+  before the curse of knowledge makes the writing difficult.
 - I don't settle for hand-waving.
-  I know what a proper description (or proof) is, and isn't.
+  I know what a proper description (or proof) is (and isn't).
