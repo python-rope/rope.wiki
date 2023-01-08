@@ -5,5 +5,5 @@
 
 My *guess* is that only one or two handfuls of patterns need to be discovered. This implies that the entire pre-writing phase (that is, creating these ENBs) will take only a few weeks, or a few months at most. I'll then create the first draft of Rope's Theory of Operation.
 
-I'm writing this detail to demonstrate that making haste slowly is the most effective way of getting to an authoritative first draft.
+This ENB demonstrates that a methodical approach is the most effective way of getting to an authoritative first draft.
 
