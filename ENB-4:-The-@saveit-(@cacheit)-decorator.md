@@ -347,13 +347,10 @@ After much study it is now "clear" that this code does two things:
 - It implements the **lazy singleton pattern**: the line `setattr(self, name, func(self, *args, **kwds))` is executed once,
   when the decorated function is first executed (*not* when the function's module is imported).
 - It injects a **private helper ivar** into `self`. The name of this ivar is `"_" + func.__name__`, but see below.
+  Only this decorator uses the private ivar.
 
-Notes:
-- *Only this decorator* is ever going to use the private ivar.
-- This decorator could be called "lazy": the *wrapper* calls `func` (and injects the helper ivar)
-  only when first executed, *not* at import time.
-- `func` could return a (Callable) factory *function* (not a value).
-  In that case the decorator itself creates the infrastructure for a factory, not a singleton.
+*Note*: `func` could return a (Callable) factory *function* (not a value).
+In that case the decorator itself creates the infrastructure for a factory, not a singleton.
 
 ### Suggestions
 
