@@ -352,7 +352,7 @@ Notes:
 - `func` could return a (Callable) factory *function* (not a value).
   In that case the decorator itself creates the infrastructure for a factory, not a singleton.
 
-Suggestions:
+### Suggestions
 
 1. `f"_singleton_{func.__name__}.replace('__', '_')` would be a better name for the private helper ivar.
 2. `@singleton` seems like a better name than either `@saveit` or `@cacheit`.
