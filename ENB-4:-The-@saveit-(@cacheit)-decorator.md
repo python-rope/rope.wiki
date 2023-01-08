@@ -344,8 +344,8 @@ def _wrapper(self, *args, **kwds):
 ```
 After much study it is now "clear" that this code does two things:
 
-- It implements the **lazy singleton pattern**: the line `setattr(self, name, func(self, *args, **kwds))` is only ever executed once,
-  and then only when the decorated function is first executed (*not* when the function's module is imported).
+- It implements the **lazy singleton pattern**: the line `setattr(self, name, func(self, *args, **kwds))` is executed once,
+  when the decorated function is first executed (*not* when the function's module is imported).
 - It injects a **private helper ivar** into `self`. The name of this ivar is `"_" + func.__name__`, but see below.
 
 Notes:
