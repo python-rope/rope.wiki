@@ -3,6 +3,8 @@
 - I'll study unit tests (one by one) using traces and pdb, looking for a new Rope pattern.
 - When I find a new pattern, I'll write it up immediately, before the curse of knowledge sets in.
 
-My *guess* is that Rope's type inference code uses one or two handfuls of patterns. Creating these ENBs (the pre-writing phase) will likely take only a few weeks. I'll then write the first draft of Rope's Theory of Operation.
+My *guess* is that Rope's type inference code uses one or two handfuls of patterns, but we shall see.
+
+Creating these ENBs constitutes the pre-writing phase. I'll then write the first draft of Rope's Theory of Operation.
 
 In short, a thorough approach will be the most effective way of writing an authoritative first draft.
