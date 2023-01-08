@@ -326,7 +326,7 @@ ropetest\objectinfertest.py
 
 </details>
 
-### So, what does this decorator do?
+### What does the decorator do?
 
 Heh. I omitted this section in the first draft due to the curse of (newly-acquired) knowledge!
 
