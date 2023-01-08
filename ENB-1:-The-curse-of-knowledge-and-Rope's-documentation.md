@@ -6,7 +6,7 @@ The curse of knowledge likely explains these defects. Rope's devs are knowledgea
 
 I am attempting to understand (in full detail) the inner workings of Rope's type inference machinery. All my ENB posts are pre-writing for new documentation.
 
-P.S. Imo I am an ideal position to judge the clarity of Rope's documentation:
+P.S. I am an ideal position to judge the clarity of Rope's documentation:
 - I have decades of experience with Leo, a large open-source project.
 - I have extensive experience (see leoAst.py) with Python's ast module.
 - I am the author of Leo's docs and am well aware of the difficulties :-)
