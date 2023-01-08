@@ -1,4 +1,4 @@
-This long Engineering Notebook post examines the `@saveit` (aka `@cacheit`) decorator in great detail. I spent several days studying what this decorator does, who calls it (and why), and its strengths and (maybe) weaknesses. I'll present detailed traces obtained by instrumenting the decorator.
+This long Engineering Notebook post examines the `@saveit` (aka `@cacheit`) decorator in detail. I spent several days studying what this decorator does, who calls it (and why). This ENB contains detailed traces obtained by instrumenting the decorator.
 
 This ENB is pre-writing for a better docstring for `@saveit`. See issue [#644](https://github.com/python-rope/rope/issues/644)
 
