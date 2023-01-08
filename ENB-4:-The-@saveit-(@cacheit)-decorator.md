@@ -357,8 +357,7 @@ In that case the decorator itself creates the infrastructure for a factory, not 
 1. `f"_singleton_{func.__name__}.replace('__', '_')` would be a better name for the private helper ivar.
 2. `@singleton` seems like a better name than either `@saveit` or `@cacheit`.
 3. If Rope *does* use this decorator to create factories, then a *separate* `@factory` decorator would be a good idea.
-   - In that case, `f"_factory_{func.__name__}.replace('__', '_')` would be a good name for the private helper ivar.
-   - More importantly, the docstring for `@factory` would be different from the docstring of `@singleton`!
+   The docstrings and annotations for the two decorators would be different.
 
 ### Summary
 
