@@ -365,7 +365,7 @@ In that case the decorator itself creates the infrastructure for a factory, not 
 This decorator is clever:
 - It avoids having to create helper (private) ivars explicitly.
 - It creates the data structures on demand, avoiding thorny issues concerning when to create data during startup.
-- It approves upon Leo's "finish-create" startup pattern.
+- It improves upon Leo's "finish-create" startup pattern.
 
 `@singleton` seems like a better name than either `saveit` or `cacheit`.
 
