@@ -1,6 +1,6 @@
 This long Engineering Notebook post examines the `@saveit` (aka `@cacheit`) decorator in detail. This ENB contains traces (both succinct and verbose) obtained by instrumenting the decorator.
 
-This ENB is pre-writing for a better docstring for `@saveit`. See issue [#644](https://github.com/python-rope/rope/issues/644)
+This ENB is pre-writing for issue [#644](https://github.com/python-rope/rope/issues/644).
 
 **tl;dr:** This decorator is a clever way of lazily initializing data. The decorator likely plays a marginal role in type inference. Its docstring deserves improving, and a new name might be advisable.
 
