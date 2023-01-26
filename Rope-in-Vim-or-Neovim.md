@@ -1,3 +1,5 @@
+Audience: Rope user
+
 There are a number of Vim integrations for using Rope:
 
 Feature matrix (note: currently incomplete!):
