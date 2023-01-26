@@ -1,3 +1,5 @@
+Audience: all rope users
+
 This page documents all known first and third party projects that supports rope, links to documentation on how to use rope in that environments, what features are supported, and whether or not the project is still maintained. 
 
 Use this page to help you decide the best option for you to integrate rope to your development environment.
