@@ -40,7 +40,7 @@ To make this work, I added the following code to the unit test:
 ```
 I also added `from leo.core.leoGlobals import g` as needed in the various rope files.
 
-These traces allowed me to locate the code that instantiates important classes.
+These traces locate the code that instantiates important classes!
 
 #### First Ahas
 
