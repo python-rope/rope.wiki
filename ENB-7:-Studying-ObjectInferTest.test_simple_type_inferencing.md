@@ -12,7 +12,7 @@ This ENB discusses my first investigations into Rope's type inference code.
 - This (and all future) ENBs will be pre-writing for new Rope documentation.<br>
   It's better to have too many notes here than too few.
 
-### First real study
+#### First real study
 
 PR [PR #653](https://github.com/python-rope/rope/pull/653) contains all my study code. This PR will always remain a draft.
 
