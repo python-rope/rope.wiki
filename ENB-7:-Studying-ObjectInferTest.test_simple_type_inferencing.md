@@ -56,8 +56,9 @@ Today's work added the following documentation to the test case:
     #     instantiates pyobjects.PyClass *and* pyobjectsdef.PyClass.
     #     (Because pyobjectsDef.PyClass is a subclass of pyobjects.PyClass.)
     # scope["Sample"] is a pynamesdef.DefinedName.
+```
 
-*Aha!*: `pdb` shows file/module names in addition to line numbers.<br>
+*Aha!* `pdb` shows file/module names in addition to line numbers.<br>
 I never noticed (or needed) those names when working with Leo,<br>
 but in Rope many classes have the same names, so this extra info is crucial!
 
@@ -95,7 +96,6 @@ __init__        pyobjects.PyModule Module         test_simple_type_inferencing,g
 
 ===== after get_string_scope
 
-test_simple_type_inferencing *** scope.pyobject <rope.base.pyobjectsdef.PyModule "" at 0x1cfe57cfb80>
 __init__         pyobjects.PyClass ClassDef       _create_structural_attributes,visit,_ClassDef,PyClass.__init__
 __init__      pyobjectsdef.PyClass                _get_structural_attributes,_create_structural_attributes,visit,_ClassDef
 
