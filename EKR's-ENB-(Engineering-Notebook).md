@@ -1,6 +1,6 @@
-I have made dozens of **ENB** (Engineering Notebook) entries in [Leo's forum](https://groups.google.com/g/leo-editor). Leo's ENBs:
+[Leo's forum](https://groups.google.com/g/leo-editor) contains dozens of my **ENB** (Engineering Notebook) entries. These ENBs:
 - are a permanent, public part of the Leonine world.
-- have recorded the evolution of many breakthroughs in Leo's design and code.
+- have recorded breakthroughs in Leo's design and code.
 - have been pre-writing for documentation.
 
 My ENB for Rope will explore Rope's type inference. It will be pre-writing for Rope's missing Theory of Operation.
