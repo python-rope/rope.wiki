@@ -23,9 +23,9 @@ This decorator:
 - injects a **private helper ivar** into `self`. The name of this ivar is `"_" + func.__name__`.
 - avoids having to create helper (private) ivars explicitly.
 - creates the data structures on demand, avoiding thorny issues concerning when to create data during startup.
-- improves upon Leo's "finish-create" startup pattern.
+- improves upon Leo's "finish-create" startup pattern, which I borrowed from Apple's Yellowbox framework.
 
-**Using the decorator to create factories**
+**Creating factories**
 
 `func` could return a (Callable) factory *function* (not a value), in which case the decorator would create the infrastructure for a factory, not a singleton. If so, a *separate* `@factory` decorator might be appropriate.
 
