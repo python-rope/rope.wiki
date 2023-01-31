@@ -11,6 +11,6 @@ My ENBs for Rope will be pre-writing for Rope's missing Theory of Operation. <br
 - [rope.leo](https://github.com/leo-editor/leo-editor-contrib/blob/master/StudyOutlines/rope.leo)
 in the [leo-editor-contrib](https://github.com/leo-editor/leo-editor-contrib) contains my semi-private nodes.
 - Some ENBs will be visible here temporarily.
-- I now have a high-energy, low-friction workflow.
+- I now have a high-energy, low-friction workflow. <br>
   Much preliminary (mostly hidden) work is complete.
 - I expect significant progress in days or weeks.
