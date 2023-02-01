@@ -13,4 +13,4 @@ in the [leo-editor-contrib](https://github.com/leo-editor/leo-editor-contrib) co
 - Some ENBs will be visible here temporarily.
 - I now have a high-energy, low-friction, workflow. <br>
   Much preliminary (mostly hidden) work is complete.
-- I expect significant progress in days or weeks.
+- Expect significant progress in days or weeks.
