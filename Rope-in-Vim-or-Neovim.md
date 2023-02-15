@@ -50,16 +50,26 @@ autocmd User lsp_setup call lsp#register_server({
     \ })
 
 function! s:on_lsp_buffer_enabled() abort
+    " suggested key mappings
 
-    nmap <buffer> <Leader>ca <plug>(lsp-code-action)
-    vmap <buffer> <Leader>ca :LspCodeAction<CR>
+    " simple code action for normal mode and visual mode
+    nmap <buffer> <Leader><Leader> <plug>(lsp-code-action)
+    vmap <buffer> <Leader><Leader> :LspCodeAction<CR>
+    
+    " alternative that uses floating window
+    " nmap <buffer> <Leader>f <plug>(lsp-code-action-float)
 
+    " mapping for filtered code actions 
+    nmap <buffer> <Leader>ri :LspCodeAction refactor.inline<CR>
+    nmap <buffer> <Leader>ro :LspCodeAction source.organizeImports<CR>
+    vmap <buffer> <Leader>rm :LspCodeAction refactor.extract<CR>
+    nmap <buffer> <Leader>rm :LspCodeAction refactor.extract<CR>
 endfunction
-
 augroup lsp_install
     autocmd!
     autocmd User lsp_buffer_enabled call s:on_lsp_buffer_enabled()
 augroup END
+
 
 ```
 
