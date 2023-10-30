@@ -32,6 +32,11 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
   - Usage guide: TODO
   - Supported features matrix: TODO
 
+- [ropify](https://github.com/niqodea/ropify): this CLI wrapper for rope's core functionality also provides ready-to-use bindings for Neovim, allowing the user to move and autoimport symbols.
+  - [Set up guide](https://github.com/niqodea/ropify#getting-started-)
+  - Usage guide: TODO
+  - [Supported features matrix](https://github.com/niqodea/ropify#current-commands-)
+
 ## Emacs
 
 - Using LSP. Also see [Language Server Protocol section](#language-server-protocol-lsp).
