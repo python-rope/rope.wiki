@@ -129,25 +129,24 @@ In `:CocConfig`:
         // ,"-vv", "--log-file", "/tmp/coc-lsp.log"
       ],
       "trace.server": "verbose",
-      "filetypes": [
-        "python"
-      ],
+      "filetypes": ["python"],
       "settings": {
-        "pyls": {
-        "enable": true,
-        "trace": {
-          "server": "verbose"
-        },
-        "commandPath": "",
-        "configurationSources": [
-          "pycodestyle"
-        ],
-        "plugins": {
+        "pylsp": {
+          "enable": true,
+          "trace": { "server": "verbose" },
+          "commandPath": "/pylsp-venv/bin/python",
+          "configurationSources": ["flake8"],
+          "plugins": {
+            //"jedi_rename": { "enabled": false },
+            //"rope_rename": { "enabled": false },
+            //"pylsp_rope": { "enabled": true, "rename": true }
+          }
         }
       }
     }
   }
 }
+
 ```
 
 ``` vim
