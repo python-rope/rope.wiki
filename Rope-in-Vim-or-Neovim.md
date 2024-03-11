@@ -139,7 +139,7 @@ In `:CocConfig`:
           "plugins": {
             //"jedi_rename": { "enabled": false },
             //"rope_rename": { "enabled": false },
-            //"pylsp_rope": { "enabled": true, "rename": true }
+            //"pylsp_rope": { "enabled": true }
           }
         }
       }
