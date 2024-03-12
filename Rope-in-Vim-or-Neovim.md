@@ -24,8 +24,7 @@ Footnotes:
 
 <a name="note-jedi">1</a>. 
     Currently, python-lsp-server defaults to using Jedi for Renaming; 
-    you have to enable Renaming using the built-in Rope integration 
-    or install pylsp-rope.
+    you have to enable Renaming using the built-in Rope integration.
 
 <a name="note-fname">2</a>. 
     extracted variable/methods can only be created using default name by 
