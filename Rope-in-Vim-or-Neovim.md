@@ -9,7 +9,7 @@ Feature matrix (note: currently incomplete!):
 | Renaming                     | ✔️          | ✔️          | ✔️<sup>[1](#note-jedi)</sup>        |
 | Extract method               | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
 | Extract variable             | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
-| Move module/global/method    | ✔️          | [buggy][1]  | ❌        |
+| Move module/global/method    | ✔️          | ✔️          | ❌        |
 | Inlining                     | ✔️          | ✔️          | ✔️        |
 | Use function                 | ✔️          | ✔️          | ✔️        |
 | Restructure                  | ✔️          | ❌          | ❌        |
