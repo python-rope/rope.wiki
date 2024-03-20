@@ -4,21 +4,24 @@ There are a number of Vim integrations for using Rope:
 
 Feature matrix (note: currently incomplete!):
 
-| Features                     | ropevim     | python-mode | python-lsp-server (pylsp-rope) |
-| ---------------------------- | ----------- | ----------- | ------------------------------ |
-| Renaming                     | ✔️          | ✔️          | ✔️<sup>[1](#note-jedi)</sup>        |
-| Extract method               | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
-| Extract variable             | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
-| Move module/global/method    | ✔️          | ✔️          | ❌        |
-| Inlining                     | ✔️          | ✔️          | ✔️        |
-| Use function                 | ✔️          | ✔️          | ✔️        |
-| Restructure                  | ✔️          | ❌          | ❌        |
-| Introduce Factory            | ✔️          | ❌          | ❌        |
-| Introduce Parameter          | ...         | ❌          | ✔️        |
-| Change method signature      | ✔️          | ✔️          | ❌        |
-| Transform module to package  | ...         | ...         | ❌         |
-| Encapsulate field            | ...         | ...         | ❌         |
-| Method to method object      | ...         | ...         | ✔️         |
+| Features                        | ropevim     | python-mode | python-lsp-server (pylsp-rope) |
+| ------------------------------- | ----------- | ----------- | ------------------------------ |
+| Renaming                        | ✔️          | ✔️          | ✔️<sup>[1](#note-jedi)</sup>        |
+| Extract method                  | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
+| Extract variable                | ✔️          | ✔️          | ✔️<sup>[2](#note-fname)</sup> |
+| Move module/global/method       | ✔️          | ✔️          | ❌        |
+| Inlining                        | ✔️          | ✔️          | ✔️        |
+| Use function                    | ✔️          | ✔️          | ✔️        |
+| Restructure                     | ✔️          | ❌          | ❌        |
+| Introduce Factory               | ✔️          | ❌          | ❌        |
+| Introduce Parameter             | ...         | ❌          | ✔️        |
+| Change method signature         | ✔️          | ✔️          | ❌        |
+| Transform module to package     | ...         | ...         | ❌         |
+| Encapsulate field               | ...         | ...         | ❌         |
+| Method to method object         | ...         | ...         | ✔️         |
+| Convert local variable to field | ...         | ...         | ✔️         |
+| Organize Import                 | ...         | ✔️          | ✔️         |
+| Generate variable/function/class | ...        | ...         | ✔️         |
 
 Footnotes:
 
