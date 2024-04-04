@@ -147,6 +147,10 @@ The Atom editor itself is already unmaintained and out of life, and the plug-in 
 
 - [ide-python](https://atom.io/packages/ide-python): this wraps over the old Palantir's `pyls`, it may be possible to switch over the LSP server to `pylsp`, but it seems to have been last updated before `pylsp-rope`, so it's unknown if it exposes any pylsp CodeAction.
 
+## TextMate
+
+- [RopeMate](https://github.com/JulianEberius/RopeMate.tmbundle): This plugin seems no longer maintained.
+
 ## ropeide
 
 A standalone IDE originally developed to showcase the use of Rope. This project is no longer maintained and is not recommended for use.
