@@ -3,6 +3,8 @@ Audience: rope developer
 - [Repology](https://repology.org/) - tracks packages across repositories 
 
 - [pkgs.org](https://pkgs.org/) - packages search for Linux and Unix
+  - [rope](https://pkgs.org/download/python-rope)
+  - [pylsp-rope](https://pkgs.org/download/python3-pylsp-rope)
 
 - [release-monitoring.org](https://release-monitoring.org/) - upstream release monitoring
   - [rope](https://release-monitoring.org/project/4010/)
