@@ -5,5 +5,7 @@ Audience: rope developer
 - [pkgs.org](https://pkgs.org/) - packages search for Linux and Unix
 
 - [release-monitoring.org](https://release-monitoring.org/) - upstream release monitoring
+  - [rope](https://release-monitoring.org/project/4010/)
+  - [rope](https://release-monitoring.org/project/281747/)
 
-- [reposcope.com](https://reposcope.com/) - Linux repositories inspector
+- [NetBSD pkgsrc](https://cdn.netbsd.org/pub/pkgsrc/current/pkgsrc/devel/py-rope/index.html)
