@@ -141,6 +141,11 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
   - Usage guide: TODO
   - Supported features matrix: TODO
 
+- [pymv](https://github.com/Ridecell/pymv)
+  - Set up guide: TODO
+  - Usage guide: TODO
+  - Supported features matrix: Can only move modules
+
 ## Atom
 
 The Atom editor itself is already unmaintained and out of life, and the plug-in website is likely to break sometime soon as well. You probably shouldn't continue using this editor. 
