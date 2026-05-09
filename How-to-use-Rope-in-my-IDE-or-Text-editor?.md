@@ -125,9 +125,9 @@ LSP is a cross-editor interface to add tooling support to IDE/text editors. Rope
 **TODO: help needed by regular users of this IDE/editor to expand on this section**
 
 - [roper](https://pypi.org/project/roper/)
-  - Set up guide: TODO
-  - Usage guide: TODO
-  - Supported features matrix: TODO
+  - Set up guide: Just run with `uvx roper`.
+  - Usage guide: Use `uvx roper --help` to see usage.
+  - Supported features matrix: find, move-by-name, move-module, renamy-by-name, rename-module.
 
 - [ropecli](https://github.com/aevri/ropecli)
 
