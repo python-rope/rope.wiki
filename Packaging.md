@@ -1,6 +1,8 @@
 Audience: rope developer
 
 - [Repology](https://repology.org/) - tracks packages across repositories 
+  - [rope](https://repology.org/project/python%3Arope/versions)
+  - [pylsp-rope](https://repology.org/project/python%3Apylsp-rope/versions)
 
 - [pkgs.org](https://pkgs.org/) - packages search for Linux and Unix
   - [rope](https://pkgs.org/download/python-rope)
